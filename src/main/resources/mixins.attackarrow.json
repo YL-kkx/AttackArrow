@@ -1,0 +1,15 @@
+{
+	"package": "com.ylkkx.attackarrow.mixin",
+	"required": true,
+	"refmap": "mixins.attackarrow.refmap.json",
+	"target": "@env(DEFAULT)",
+	"minVersion": "0.8.5",
+	"compatibilityLevel": "JAVA_8",
+	"mixins": [
+		"ArrowGateMixin",
+		"ArrowHitMixin",
+		"UseEntityMixin"
+	],
+	"client": [],
+	"server": []
+}
